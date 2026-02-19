@@ -1,0 +1,16 @@
+{
+  "agent_id": "699746de953ca8351f0efee6",
+  "agent_name": "Academic Literature Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "merger_integration_papers": "string",
+    "financial_synergy_research": "string",
+    "cultural_integration_studies": "string",
+    "technology_integration_research": "string",
+    "healthcare_specific_studies": "string",
+    "key_frameworks_identified": "string",
+    "summary_and_recommendations": "string"
+  }
+}

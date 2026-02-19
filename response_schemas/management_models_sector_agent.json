@@ -1,0 +1,15 @@
+{
+  "agent_id": "699746c81c2e0d563d26cca3",
+  "agent_name": "Management Models & Sector Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "change_management_models": "string",
+    "synergy_frameworks": "string",
+    "sector_case_studies": "string",
+    "recommended_model_combination": "string",
+    "implementation_considerations": "string",
+    "risk_mitigation_strategies": "string"
+  }
+}

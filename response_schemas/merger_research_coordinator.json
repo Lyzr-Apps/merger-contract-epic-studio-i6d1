@@ -1,0 +1,17 @@
+{
+  "agent_id": "699746f2953ca8351f0efee8",
+  "agent_name": "Merger Research Coordinator",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "executive_summary": "string",
+    "company_profiles": "string",
+    "financial_analysis": "string",
+    "academic_literature_review": "string",
+    "management_model_recommendations": "string",
+    "sector_analysis": "string",
+    "risk_factors": "string",
+    "preliminary_recommendations": "string"
+  }
+}

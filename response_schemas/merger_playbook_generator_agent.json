@@ -1,0 +1,19 @@
+{
+  "agent_id": "6997470525cb8c28e05428f4",
+  "agent_name": "Merger Playbook Generator Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "schema": {
+    "executive_summary": "string",
+    "people_integration_plan": "string",
+    "process_alignment": "string",
+    "technology_consolidation": "string",
+    "financial_roadmap": "string",
+    "management_framework": "string",
+    "decision_trees": "string",
+    "implementation_timeline": "string",
+    "risk_register": "string",
+    "appendices": "string"
+  }
+}

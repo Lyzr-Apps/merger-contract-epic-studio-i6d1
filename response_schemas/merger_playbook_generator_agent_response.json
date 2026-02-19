@@ -1,0 +1,40 @@
+{
+  "agent_name": "Merger Playbook Generator Agent",
+  "agent_id": "6997470525cb8c28e05428f4",
+  "description": "Synthesizes all research findings into a comprehensive merger implementation playbook/contract with decision trees, covering people integration, process alignment, tooling consolidation, financial planning, and management model recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "executive_summary": "string",
+    "people_integration_plan": "string",
+    "process_alignment": "string",
+    "technology_consolidation": "string",
+    "financial_roadmap": "string",
+    "management_framework": "string",
+    "decision_trees": "string",
+    "implementation_timeline": "string",
+    "risk_register": "string",
+    "appendices": "string"
+  },
+  "example_response": {
+    "executive_summary": "sample string",
+    "people_integration_plan": "sample string",
+    "process_alignment": "sample string",
+    "technology_consolidation": "sample string",
+    "financial_roadmap": "sample string",
+    "management_framework": "sample string",
+    "decision_trees": "sample string",
+    "implementation_timeline": "sample string",
+    "risk_register": "sample string",
+    "appendices": "sample string"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}

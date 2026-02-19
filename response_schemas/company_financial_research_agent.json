@@ -1,0 +1,17 @@
+{
+  "agent_id": "699746c7ef9dbe291e155d10",
+  "agent_name": "Company & Financial Research Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "company_a_profile": "string",
+    "company_b_profile": "string",
+    "financial_comparison": "string",
+    "market_analysis": "string",
+    "org_structure_assessment": "string",
+    "technology_comparison": "string",
+    "risk_factors": "string",
+    "competitive_landscape": "string"
+  }
+}

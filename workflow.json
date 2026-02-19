@@ -1,0 +1,54 @@
+{
+  "agents": [
+    {
+      "id": "699746c7ef9dbe291e155d10",
+      "name": "Company & Financial Research Agent",
+      "type": "sub-agent",
+      "description": "Researches both companies' financials, org structure, market position, recent news, and competitive landscape using web search",
+      "model": "sonar-pro",
+      "provider": "perplexity",
+      "managed_agents": []
+    },
+    {
+      "id": "699746de953ca8351f0efee6",
+      "name": "Academic Literature Agent",
+      "type": "sub-agent",
+      "description": "Searches academic databases for peer-reviewed papers on healthcare mergers, integration frameworks, and financial synergy models",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "managed_agents": []
+    },
+    {
+      "id": "699746c81c2e0d563d26cca3",
+      "name": "Management Models & Sector Agent",
+      "type": "sub-agent",
+      "description": "Researches proven management/change models (Kotter, McKinsey7S, ADKAR, etc.) and sector-specific merger case studies relevant to the companies' industries",
+      "model": "sonar-pro",
+      "provider": "perplexity",
+      "managed_agents": []
+    },
+    {
+      "id": "699746f2953ca8351f0efee8",
+      "name": "Merger Research Coordinator",
+      "type": "manager",
+      "description": "Coordinates sub-agents to research both companies across financial, academic, and strategic dimensions; aggregates all findings into a unified research brief",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "managed_agents": [
+        "699746c7ef9dbe291e155d10",
+        "699746de953ca8351f0efee6",
+        "699746c81c2e0d563d26cca3"
+      ]
+    },
+    {
+      "id": "6997470525cb8c28e05428f4",
+      "name": "Merger Playbook Generator Agent",
+      "type": "independent",
+      "description": "Synthesizes all research findings into a comprehensive merger implementation playbook/contract with decision trees, covering people integration, process alignment, tooling consolidation, financial planning, and management model recommendations",
+      "model": "gpt-4.1",
+      "provider": "openai",
+      "managed_agents": [],
+      "file_output": true
+    }
+  ]
+}
